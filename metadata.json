@@ -1,0 +1,6 @@
+{
+  "name": "Python Sorting Visualizer",
+  "description": "An interactive web application powered by Python to visualize, compare, and execute sorting algorithms like Quick Sort, Merge Sort, Heap Sort, Bubble Sort, Insertion Sort, Selection Sort, and custom Python algorithms step-by-step.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
